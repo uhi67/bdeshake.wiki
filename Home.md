@@ -17,9 +17,9 @@ Deshakes (stabilizes) one video file or files of a directory to the same directo
 
 1. Save this single file to anywhere in your windows machine.
 2. Edit global setting below:
-	(a) ffmpegbase is the path to the installed ffmpeg
-	(b) commandbase is the path to the installed virtualdub
-	(c) change any other settings if you want
+	* ffmpegbase is the path to the installed ffmpeg
+	* commandbase is the path to the installed virtualdub
+	* change any other settings if you want
 3. Review extensions and template files (if you know virtualdub scripting)
 
 If template directory does not exists, it will be created and it's content initialized from this 

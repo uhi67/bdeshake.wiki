@@ -16,7 +16,7 @@ Deshakes (stabilizes) one video file or files of a directory to the same directo
 ## Installation ##
 
 1. Save this single file to anywhere in your windows machine.
-2. Edit global settings below:
+2. Edit global settings at the start of the js block:
 	* ffmpegbase is the path to the installed ffmpeg
 	* commandbase is the path to the installed virtualdub
 	* change any other settings if you want
@@ -41,7 +41,7 @@ uses jobs template files in priority order:
 - templates\vd-deshake-%ext%-%int%.jobs.sample
 - templates\vd-deshake-%ext%.jobs.sample
 - templates\vd-deshake-default.jobs.sample
-If templates directory is missing, embedded template files are used.
+If templates directory is missing, it will be initialized from embedded template files (not ready).
 Creates %inputpath%\%filename%.ds.log file
 Runs "...\VirtualDub\Veedub64.exe" /s %filename%.ds.jobs /x
 Returns only when finished
@@ -61,6 +61,7 @@ If you close manually the ongoing processes, the result may be some damaged outp
 ## Bugs ##
 - avi does not work
 - PAL Wide is converting to 4:3
+- template init is not ready
 
 ## External references ##
 - [[http://virtualdub.org/]]

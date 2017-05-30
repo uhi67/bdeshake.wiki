@@ -63,8 +63,8 @@ If you close manually the ongoing processes, the result may be some damaged outp
 - PAL Wide is converting to 4:3
 
 ## External references ##
--[[http://virtualdub.org/]]
--[[http://ffmpeg.org/]]
--[[http://www.virtualdub.org/docs/vdscript.txt]]
--[[http://www.guthspot.se/video/deshaker.htm]]
--[[http://forum.videohelp.com/threads/367446-Virtualdub-External-Encoder-feature]]
+- [[http://virtualdub.org/]]
+- [[http://ffmpeg.org/]]
+- [[http://www.virtualdub.org/docs/vdscript.txt]]
+- [[http://www.guthspot.se/video/deshaker.htm]]
+- [[http://forum.videohelp.com/threads/367446-Virtualdub-External-Encoder-feature]]
